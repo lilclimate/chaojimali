@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Super Mario Clone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="game-container">
+        <canvas id="gameCanvas" width="800" height="600"></canvas>
+        <div id="ui-layer">
+            <div id="score">Score: 0</div>
+            <div id="lives">Lives: 3</div>
+            <div id="start-screen">
+                <h1>Super Mario Clone</h1>
+                <p>Press SPACE to Start</p>
+                <p>Arrows to Move, SPACE to Jump</p>
+            </div>
+            <div id="game-over-screen" class="hidden">
+                <h1>Game Over</h1>
+                <p>Press SPACE to Restart</p>
+            </div>
+        </div>
+    </div>
+    <script src="assets.js"></script>
+    <script src="levels.js"></script>
+    <script src="game.js"></script>
+</body>
+
+</html>
